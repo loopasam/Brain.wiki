@@ -1,3 +1,5 @@
+http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
+
 # OWL 2 EL
 
 The OWL 2 EL profile [EL++,EL++ Update] is designed as a subset of OWL 2 that is particularly suitable for applications employing ontologies that define very large numbers of classes and/or properties,
