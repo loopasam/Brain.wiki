@@ -8,13 +8,18 @@ For example, OWL 2 EL provides class constructors that are sufficient to express
 ## Feature Overview
 ```
 Individual := NamedIndividual
+
 ObjectPropertyExpression := ObjectProperty
+
 ClassExpression :=
     Class | ObjectIntersectionOf | ObjectOneOf |
     ObjectSomeValuesFrom | ObjectHasValue | ObjectHasSelf |
     DataSomeValuesFrom | DataHasValue
+
 ObjectOneOf := 'ObjectOneOf' '(' Individual ')'
+
 DataRange := Datatype | DataIntersectionOf | DataOneOf
+
 DataOneOf := 'DataOneOf' '(' Literal ')'
 
 ClassAxiom := SubClassOf | EquivalentClasses | DisjointClasses
