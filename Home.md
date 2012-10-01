@@ -1,5 +1,3 @@
-http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
-
 # Brain
 
 Facade for typeless interaction with the OWL-API. Brain is designed for the manipulation of biomedical 
