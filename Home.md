@@ -67,6 +67,8 @@ OWL (Manchester syntax): `Nucleus subClassOf part-of some Cell`
 
 **Brain** implementation:
 ```java
+//Main method - All exceptions are thrown (BrainException)
+public static void main(String[] args) throws BrainException {
 //You will always need a Brain object
 Brain brain = new Brain();
 //Add the OWL classes
@@ -76,4 +78,5 @@ brain.addClass("Cell");
 brain.addObjectProperty("part-of");
 //Assert the axiom
 brain.subClassOf("Nucleus", "part-of some Cell");
+}
 ```
