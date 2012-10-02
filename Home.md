@@ -27,23 +27,23 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 ## Core concepts
 
-Brain is a [facade](http://en.wikipedia.org/wiki/Facade_pattern) for the [OWL-API](http://owlapi.sourceforge.net/), wrapping 
+**Brain** is a [facade](http://en.wikipedia.org/wiki/Facade_pattern) for the [OWL-API](http://owlapi.sourceforge.net/), wrapping 
 the [Elk reasoner](https://code.google.com/p/elk-reasoner/) for reasoning task, such as query or consistency checking. 
-Brain has been designed with biomedical knowledge in mind. In this domain, knowledge bases are usually very large 
+**Brain** has been designed with biomedical knowledge in mind. In this domain, knowledge bases are usually very large 
 and mostly focused on the [TBox](http://en.wikipedia.org/wiki/Tbox) (mostly classes, very few instances). Biomedical ontologies are therefore very often
 following an [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile, suitable for fast reasoning (decidable in polynomial time). The initial goal 
-of Brain is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
-intuitive [Manchester syntax](http://www.co-ode.org/resources/reference/manchester_syntax/). In order to understand how to program using Brain, you
+of **Brain** is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
+intuitive [Manchester syntax](http://www.co-ode.org/resources/reference/manchester_syntax/). In order to understand how to program using **Brain**, you
  should understand the following core concepts.
 
 ### Unique ontology
 
-Basically, a instance of a Brain object hold a reference to only one ontology or one knowledge base. You can of course import some external ontologies,
+Basically, a instance of a **Brain** object hold a reference to only one ontology or one knowledge base. You can of course import some external ontologies,
  refer to external terms, but at the end it will resolve to only one ontology.
  
 ### Unique names
 
-The names of OWL entities handled by a Brain object have to be unique. This is motivated by the fact that Brain hides as much as possible the cumbersome
+The names of OWL entities handled by a **Brain** object have to be unique. This is motivated by the fact that **Brain** hides as much as possible the cumbersome
  interaction with prefixes, IRI and URIs. Everything resolves to names.
 
 ### Type less
@@ -53,16 +53,19 @@ It results in less and more explicit code.
 
 ### Error-handling driven
 
-Because the interaction with Brain is built around strings rather than Java objects, special care has to be put on exception handling, in order 
-to preserve the consistency of the ontology. Brain throws a lot of possible exceptions, depending the type of operation you want to carry. All exceptions are
+Because the interaction with **Brain** is built around strings rather than Java objects, special care has to be put on exception handling, in order 
+to preserve the consistency of the ontology. **Brain** throws a lot of possible exceptions, depending the type of operation you want to carry. All exceptions are
 subclasses of `BrainException`.
 
-### Example of axiom
+### Example of axiom expressed with different formalism
 
 Natural language: `A nucleus is part of some cells.`
+
 Description Logic: `Nucleus ⊆ ∃part-of.Cell`
+
 OWL (Manchester syntax): `Nucleus subClassOf part-of some Cell`
-Brain implementation:
+
+**Brain** implementation:
 ```java
 //You will always need a Brain object
 Brain brain = new Brain();
@@ -73,13 +76,4 @@ brain.addClass("Cell");
 brain.addObjectProperty("part-of");
 //Assert the axiom
 brain.subClassOf("Nucleus", "part-of some Cell");
-```
-
-### Population of the knowledge-base
-
-```java
-Brain brain = new Brain();
-brain.addClass("A");
-brain.addClass("B");
-brain.subClassOf("A", "B");
 ```
