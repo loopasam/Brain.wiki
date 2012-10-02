@@ -1,4 +1,8 @@
-### OWL classes handling
+List of examples:
+[OWL classes handling](#classes)
+
+
+### OWL classes handling<a id="classes"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
