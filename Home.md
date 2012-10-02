@@ -36,18 +36,26 @@ following an OWL 2 EL profile, suitable for fast reasoning (decidable in polynom
 The initial goal of Brain is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
 [Manchester syntax](http://www.co-ode.org/resources/reference/manchester_syntax/).
 
-```
-Parent ≡ Person ⊓ ∃hasChild.Person
-```
+In order to understand how to program using Brain, you should understand the following core concepts.
+
 ### Unique ontology
 
-
+Basically, a instance of a Brain object hold a reference to only one ontology or one knowledge base. You can of course import some external ontologies,
+ refer to external terms, but at the end it will resolve to only one ontology.
 
 ### Unique names
 
+The names of OWL entities handled by a Brain object have to be unique, other
 
+### Type-less interaction
+
+### Error-handling driven
 
 ## Examples
+
+```
+Parent ≡ Person ⊓ ∃hasChild.Person
+```
 
 ### Population of the knowledge-base
 
