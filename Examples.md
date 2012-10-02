@@ -171,7 +171,7 @@ public static void main(String[] args) throws BrainException {
   brain.equivalentProperties("part-of", "is-part-of");
   
   brain.addObjectProperty("positively-regulates");
-brain.addObjectProperty("regulates");
+  brain.addObjectProperty("regulates");
     
   //Declare a that the 'positively-regulates' object property
   //is a sub-property of the 'regulates' property
@@ -195,7 +195,7 @@ public static void main(String[] args) throws BrainException {
   brain.save("your/path/knowledge-base.owl");
 }
 ```
-The prefix of the class added will not be considered anymore, except for printing:
+The prefix of the class added will not be considered anymore, except when saving the file:
 ```xml
 Prefix: : <brain#>
 Prefix: : [...]
