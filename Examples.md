@@ -194,7 +194,7 @@ public static void main(String[] args) throws BrainException {
   brain.addClass("http://www.example.org/External-Class");
   brain.save("your/path/knowledge-base.owl");
 }
-``` 
+```
 The prefix of the class added will not be considered anymore, except for printing:
 ```xml
 Prefix: : <brain#>
@@ -216,7 +216,7 @@ public static void main(String[] args) throws BrainException {
   brain.prefix("http://www.example.org/", "example");
   brain.save("your/path/knowledge-base.owl");
 }
-``` 
+```
 The file now:
 ```xml
 Prefix: example: <http://www.example.org/>
