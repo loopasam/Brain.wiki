@@ -98,11 +98,58 @@ public static void main(String[] args) throws BrainException {
   brain.addAnnotationProperty("creator");
   
   //Annotate the class with 
-  brain.annotation("A", "definitionCorrupted", "this is the definition of the entity");
+  brain.annotation("BRAIN01", "creator", "Bob Marley");
   
-  //Declare the domain of the property
-  brain.domain("has-id", "Thing");
 }
+```
+
+### File handling
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("Nucleus");
+  
+  //Save the ontology at the specified path
+  brain.save("your/path/knowledge-base.owl");
+}
+```
+
+The default prefix for the classes is 'brain#'. The default ontology IRI is 'brain.owl'.
+The ontology is formated using Manchester OWL syntax.
+```xml
+Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
+Prefix: owl: <http://www.w3.org/2002/07/owl#>
+Prefix: : <brain#>
+Prefix: xml: <http://www.w3.org/XML/1998/namespace>
+Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+Ontology: <brain.owl>
+
+Class: Nucleus
+```
+
+It is possible to modify the default prefix by passing it to the constructor:
+```java
+public static void main(String[] args) throws BrainException {
+
+  //Specifiy a custom prefix (argument 1) and a custom IRI for
+  //the ontology (where the ontology will be located on the web). 
+  Brain brain = new Brain("htt://www.example.org/", "http://www.example.org/demo.owl");
+  brain.addClass("Nucleus");
+  brain.save("your/path/knowledge-base.owl");
+}
+
+```
+
+Notice that the prefix changed in the file:
+```xml
+Prefix: : <http://www.example.org/>
+
+Ontology: <http://www.example.org/demo.owl>
+
+Class: Nucleus
 ```
 
 ### Assigning a prefix to your ontology
