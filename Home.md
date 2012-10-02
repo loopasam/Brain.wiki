@@ -1,6 +1,4 @@
-## Brain
-
-Facade for typeless interaction with the OWL-API. Brain is designed for the manipulation of biomedical 
+Facade for typeless interaction with the OWL-API. **Brain** is designed for the manipulation of biomedical 
 knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL). 
 The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks.
 
@@ -80,3 +78,8 @@ public static void main(String[] args) throws BrainException {
   brain.subClassOf("Nucleus", "part-of some Cell");
 }
 ```
+
+### Documentation and examples
+
+The best way to learn **Brain** is via the [examples provided](./wiki/Examples). If you think that a feature is missing 
+or if you need some more help, feel free to [contact me](http://samuelcroset.com/contact).
