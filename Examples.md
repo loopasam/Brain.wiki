@@ -1,5 +1,6 @@
 List of examples:
-[OWL classes handling](#classes)
+
+- [OWL classes handling](#classes)
 
 
 ### OWL classes handling<a id="classes"/>
