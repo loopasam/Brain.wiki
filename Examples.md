@@ -50,10 +50,6 @@ public static void main(String[] args) throws BrainException {
   brain.addObjectProperty("regulates");
   brain.addObjectProperty("positively-regulates");
   
-  //Declare a that the 'positively-regulates' object property
-  //is a sub-property of the 'regulates' property
-  brain.subPropertyOf("positively-regulates", "regulates");
-  
   //Declare chained properties. Here the chain expressed
   //is 'regulates o part-of' --> 'regulates'
   brain.chain("regulates o part-of", "regulates");  
@@ -134,27 +130,99 @@ It is possible to modify the default prefix by passing it to the constructor:
 ```java
 public static void main(String[] args) throws BrainException {
 
-  //Specifiy a custom prefix (argument 1) and a custom IRI for
+  //Specifiy a custom prefix (argument 1) and a custom IRI (argument 2) for
   //the ontology (where the ontology will be located on the web). 
-  Brain brain = new Brain("htt://www.example.org/", "http://www.example.org/demo.owl");
+  Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");
   brain.addClass("Nucleus");
   brain.save("your/path/knowledge-base.owl");
 }
-
 ```
 
-Notice that the prefix changed in the file:
+Notice that the default prefix changed in the file:
 ```xml
 Prefix: : <http://www.example.org/>
+Prefix: [...]
 
 Ontology: <http://www.example.org/demo.owl>
 
 Class: Nucleus
 ```
 
-### Assigning a prefix to your ontology
+### Axioms declaration (hierarchy)
 ```java
-//The first parameter is the prefix (has to finish by either '/' or '#')
-//The second parameter is the ontology IRI
-Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("Nucleus");
+  brain.addClass("Cell");
+  brain.addObjectProperty("part-of");
+  
+  //Declare a subClassOf axiom. You can formulate class expressions too.
+  brain.subClassOf("Nucleus", "part-of some Cell");
+  
+  brain.addClass("Biological-Cell");
+  
+  //Declare the two classes as equivalent
+  brain.equivalentClasses("Biological-Cell", "Cell");
+  
+  brain.addObjectProperty("is-part-of");
+  
+  //Declare two properties as equivalent
+  brain.equivalentProperties("part-of", "is-part-of");
+  
+  brain.addObjectProperty("positively-regulates");
+brain.addObjectProperty("regulates");
+    
+  //Declare a that the 'positively-regulates' object property
+  //is a sub-property of the 'regulates' property
+  brain.subPropertyOf("positively-regulates", "regulates");
+  
+}
+
+```
+
+### References to external OWL entities
+
+An important facet of OWL ontologies is the capacity to reference to a class from an external ontology.
+In Brain you have the possibility to do so. Just enter the valid IRI of the entity you want to refer too.
+You can also configure the prefix if you want to save a clean file later on.
+
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("http://www.example.org/External-Class");
+  brain.save("your/path/knowledge-base.owl");
+}
+``` 
+The prefix of the class added will not be considered anymore, except for printing:
+```xml
+Prefix: : <brain#>
+Prefix: : [...]
+
+Ontology: <brain.owl>
+
+Class: <http://www.example.org/External-Class>
+```
+It is possible to clean a bit the file by defining a prefix:
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("http://www.example.org/External-Class");
+  
+  //Declare the prefix, first argument is the long form and the
+  //second argument is the shortcut.
+  brain.prefix("http://www.example.org/", "example");
+  brain.save("your/path/knowledge-base.owl");
+}
+``` 
+The file now:
+```xml
+Prefix: example: <http://www.example.org/>
+Prefix: [...]
+
+Ontology: <brain.owl>
+
+Class: example:External-Class
 ```
