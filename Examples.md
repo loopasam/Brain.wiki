@@ -28,6 +28,7 @@ public static void main(String[] args) throws BrainException {
 ### OWL object properties handling
 ```java
 public static void main(String[] args) throws BrainException {
+
   Brain brain = new Brain();  
   brain.addClass("Cellular-Component");
   
@@ -40,11 +41,67 @@ public static void main(String[] args) throws BrainException {
   //Make an object property reflective
   brain.reflective("part-of");
   
-  //Assert domain relationship for the property
+  //Declare domain for the property
   brain.domain("part-of", "Cellular-Component");
   
-  //Assert range relationship for the property
+  //Declare range for the property
   brain.range("part-of", "Cellular-Component");
+  
+  brain.addObjectProperty("regulates");
+  brain.addObjectProperty("positively-regulates");
+  
+  //Declare a that the 'positively-regulates' object property
+  //is a sub-property of the 'regulates' property
+  brain.subPropertyOf("positively-regulates", "regulates");
+  
+  //Declare chained properties. Here the chain expressed
+  //is 'regulates o part-of' --> 'regulates'
+  brain.chain("regulates o part-of", "regulates");  
+}
+```
+
+### OWL data properties handling
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  
+  //Declare the OWL data property
+  brain.addDataProperty("has-id");
+  
+  //Declare the property as functional 
+  brain.functional("has-id");
+  
+  //Declare the range of the property using XML data type
+  //here for instance: http://www.w3.org/2001/XMLSchema#integer
+  brain.range("has-id", brain.INTEGER);
+  
+  //Declare the domain of the property
+  brain.domain("has-id", "Thing");
+}
+```
+
+### OWL annotation properties handling
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("BRAIN01");
+  
+  //Label the class using rdfs:label
+  brain.label("BRAIN01", "This is the content of the label");
+  
+  //Label the class using rdfs:comment
+  brain.comment("BRAIN01", "This is a useless comment");
+  
+  //Add a custom annotation property
+  brain.addAnnotationProperty("creator");
+  
+  //Annotate the class with 
+  brain.annotation("A", "definitionCorrupted", "this is the definition of the entity");
+  
+  //Declare the domain of the property
+  brain.domain("has-id", "Thing");
 }
 ```
 
