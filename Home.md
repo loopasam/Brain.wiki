@@ -17,7 +17,7 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 ### Local
 
-//TODO github site
+//TODO github site whatever
 
 ### Maven
 
