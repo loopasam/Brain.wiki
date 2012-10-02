@@ -42,14 +42,22 @@ In order to understand how to program using Brain, you should understand the fol
 
 Basically, a instance of a Brain object hold a reference to only one ontology or one knowledge base. You can of course import some external ontologies,
  refer to external terms, but at the end it will resolve to only one ontology.
-
+ 
 ### Unique names
 
-The names of OWL entities handled by a Brain object have to be unique, other
+The names of OWL entities handled by a Brain object have to be unique. This is motivated by the fact that Brain hides as much as possible the cumbersome
+ interaction with prefixes, IRI and URIs. Everything resolves to names.
 
-### Type-less interaction
+### Type less
+
+The interaction with the ontology is done via strings (type-less). Expressions and queries are formulated in Manchester syntax. 
+It results in less and more explicit code.
 
 ### Error-handling driven
+
+Because the interaction with Brain is built around strings rather than Java objects, special care has to be put on exception handling, in order 
+to preserve the consistency of the ontology. Brain throws a lot of possible exceptions, depending the type of operation you want to carry. All exceptions are
+subclasses of `BrainException`.
 
 ## Examples
 
