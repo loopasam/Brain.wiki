@@ -25,18 +25,16 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 //TODO synchro with sonatype OSS
 
-## Core concept
+## Core concepts
 
 Brain is a [facade](http://en.wikipedia.org/wiki/Facade_pattern) for the [OWL-API](http://owlapi.sourceforge.net/), wrapping 
 the [Elk reasoner](https://code.google.com/p/elk-reasoner/) for reasoning task, such as query or consistency checking. 
 Brain has been designed with biomedical knowledge in mind. In this domain, knowledge bases are usually very large 
 and mostly focused on the [TBox](http://en.wikipedia.org/wiki/Tbox) (mostly classes, very few instances). Biomedical ontologies are therefore very often
-following an OWL 2 EL profile, suitable for fast reasoning (decidable in polynomial time).
-
-The initial goal of Brain is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
-[Manchester syntax](http://www.co-ode.org/resources/reference/manchester_syntax/).
-
-In order to understand how to program using Brain, you should understand the following core concepts.
+following an [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile, suitable for fast reasoning (decidable in polynomial time). The initial goal 
+of Brain is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
+intuitive [Manchester syntax](http://www.co-ode.org/resources/reference/manchester_syntax/). In order to understand how to program using Brain, you
+ should understand the following core concepts.
 
 ### Unique ontology
 
@@ -59,10 +57,22 @@ Because the interaction with Brain is built around strings rather than Java obje
 to preserve the consistency of the ontology. Brain throws a lot of possible exceptions, depending the type of operation you want to carry. All exceptions are
 subclasses of `BrainException`.
 
-## Examples
+### Example of axiom
 
-```
-Parent ≡ Person ⊓ ∃hasChild.Person
+Natural language: `A nucleus is part of some cells.`
+Description Logic: `Nucleus ⊆ ∃part-of.Cell`
+OWL (Manchester syntax): `Nucleus subClassOf part-of some Cell`
+Brain implementation:
+```java
+//You will always need a Brain object
+Brain brain = new Brain();
+//Add the OWL classes
+brain.addClass("Nucleus");
+brain.addClass("Cell");
+//Add the OWL object property
+brain.addObjectProperty("part-of");
+//Assert the axiom
+brain.subClassOf("Nucleus", "part-of some Cell");
 ```
 
 ### Population of the knowledge-base
