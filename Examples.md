@@ -1,4 +1,4 @@
-## Table of content:
+### Table of content:
 
 - [OWL classes handling](#classes)
 - [OWL object properties handling](#oproperties)
