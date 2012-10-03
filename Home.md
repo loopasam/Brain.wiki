@@ -27,7 +27,8 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 **Brain** is a [facade](http://en.wikipedia.org/wiki/Facade_pattern) for the [OWL-API](http://owlapi.sourceforge.net/), wrapping 
 the [Elk reasoner](https://code.google.com/p/elk-reasoner/) for reasoning task, such as query or consistency checking. 
-**Brain** has been designed with biomedical knowledge in mind. In this domain, knowledge bases are usually very large 
+**Brain** has been designed with biomedical knowledge in mind, which can expressed as an OWL ontology or knowledge-base. In this domain, 
+knowledge bases are usually very large 
 and mostly focused on the [TBox](http://en.wikipedia.org/wiki/Tbox) (lots of classes, few instances). Biomedical ontologies are therefore very often
 following an [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) profile, suitable for fast reasoning (decidable in polynomial time). The initial goal 
 of **Brain** is to provide a simplified interaction with the OWL-API. Classes and expressions are entered using the 
@@ -36,7 +37,7 @@ intuitive [Manchester syntax](http://www.co-ode.org/resources/reference/manchest
 
 ### Unique ontology
 
-Basically, a instance of a **Brain** object hold a reference to only one ontology or one knowledge base. You can of course import some external ontologies,
+Basically, a instance of a **Brain** object hold a reference to only one ontology (also called knowledge-base). You can of course import some external ontologies,
  refer to external terms, but at the end it will resolve to only one ontology.
  
 ### Unique names
@@ -79,7 +80,7 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-Serialised axiom:
+Serialised ontology:
 ```xml
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>

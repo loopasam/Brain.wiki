@@ -238,8 +238,6 @@ Ontology: <brain.owl>
 Class: example:External-Class
 ```
 
-### 
-
 ### Loading external knowledge-bases<a id="learn"/>
 ```java
 public static void main(String[] args) throws BrainException {
@@ -250,7 +248,7 @@ public static void main(String[] args) throws BrainException {
   brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
   
   //The class is accessible and the content of the loaded ontology is accessible
-  //Normal operation can be performed, e.g.
+  //standard operations can be performed, e.g.
   OWLClass cell = brain.getOWLClass("Cell");
   brain.addClass("MyNewClass");
   
@@ -259,3 +257,30 @@ public static void main(String[] args) throws BrainException {
   brain.save("your/path/knowledge-base.owl");
 }
 ```
+
+### Testing the profile of the ontology
+
+**Brain** is focused on the handling of ontologies respecting the OWL 2 EL profile. However it doesn't strictly
+prevent you from using constructs not in the scope of this profile, as you still have access to the underlying OWL-API (facade pattern).
+If you have doubts about the profile of the ontology you are using, use this method to retrieve the violations.
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
+  
+  //Determine whether the ontology follows the EL profile or not
+  boolean hasElProfile = brain.hasElProfile();
+  
+  //Print out the violations
+  //A common violation not affecting the logic of the ontology
+  //is 'Ontology IRI not absolute: <brain.owl>'. It is your call to look
+  //at the violations and to correct them. Some of them are harmless,
+  //but some of them might corrupt the results or throw errors later on
+  //if not solved
+  for (String violation : brain.getElProfileViolations()) {
+    System.out.println(violation);
+  }
+}
+```
+ 
