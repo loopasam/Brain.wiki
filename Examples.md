@@ -1,6 +1,5 @@
-Table of content:
+## Table of content:
 
-- [OWL classes handling](#classes)
 - [OWL classes handling](#classes)
 - [OWL object properties handling](#oproperties)
 - [OWL data properties handling](#dproperties)
