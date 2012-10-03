@@ -1,13 +1,13 @@
-List of examples:
+Table of content:
 
 - [OWL classes handling](#classes)
-- [OWL classes handling(#classes)
-- [OWL object properties handling(#oproperties)
-- [OWL data properties handling(#dproperties)
-- [OWL annotation properties handling(#aproperties)
-- [File handling(#file)
-- [Axioms declaration (hierarchy)(#taxo)
-- [References to external OWL entities(#external)
+- [OWL classes handling](#classes)
+- [OWL object properties handling](#oproperties)
+- [OWL data properties handling](#dproperties)
+- [OWL annotation properties handling](#aproperties)
+- [File handling](#file)
+- [Axioms declaration (hierarchy)](#taxo)
+- [References to external OWL entities](#external)
 
 - - -
 ### OWL classes handling<a id="classes"/>
