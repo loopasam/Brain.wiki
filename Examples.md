@@ -7,10 +7,10 @@
 - [File handling](#file)
 - [Axioms declaration (hierarchy)](#taxo)
 - [References to external OWL entities](#external)
-- [Loading external knowledge-bases](#learn")
-- [Querying the ontology with the reasoner](#reasoner")
-- [Logical test via the reasoner](#test")
-- [Testing the profile of the ontology](#profile")
+- [Loading external knowledge-bases](#learn)
+- [Querying the ontology with the reasoner](#reasoner)
+- [Logical test via the reasoner](#test)
+- [Testing the profile of the ontology](#profile)
 
 - - -
 ### OWL classes handling<a id="classes"/>
