@@ -7,6 +7,10 @@
 - [File handling](#file)
 - [Axioms declaration (hierarchy)](#taxo)
 - [References to external OWL entities](#external)
+- [Loading external knowledge-bases](#learn")
+- [Querying the ontology with the reasoner](#reasoner")
+- [Logical test via the reasoner](#test")
+- [Testing the profile of the ontology](#profile")
 
 - - -
 ### OWL classes handling<a id="classes"/>
@@ -18,6 +22,10 @@ public static void main(String[] args) throws BrainException {
   
   //Add a new class called 'Nucleus' to the knowledge base.
   brain.addClass("Nucleus");
+  
+  //Retieves the class 'Nucleus'. The class is of type 'OWLClass'
+  //as in the OWL-API
+  OWLClass nucleus = brain.getOWLClass("Nucleus");
   
   //An exception will be thrown (BadNameException)
   //because the name is not encodable as a URI (blank spaces are not allowed).
@@ -45,6 +53,10 @@ public static void main(String[] args) throws BrainException {
   
   //Add an object property
   brain.addObjectProperty("part-of");
+  
+  //Retrieves an object property as 'OWLObjectProperty'
+  //as defined by the OWL-API
+  OWLObjectProperty partOf = brain.getOWLObjectProperty("part-of");
   
   //Make an object property transitive
   brain.transitive("part-of");
@@ -98,15 +110,20 @@ public static void main(String[] args) throws BrainException {
   //Label the class using rdfs:label
   brain.label("BRAIN01", "This is the content of the label");
   
+  //Retrieves the label of the class 'BRAIN01'
+  String label = brain.getLabel("BRAIN01");
+  
   //Label the class using rdfs:comment
   brain.comment("BRAIN01", "This is a useless comment");
   
   //Add a custom annotation property
   brain.addAnnotationProperty("creator");
-  
+    
   //Annotate the class with 
   brain.annotation("BRAIN01", "creator", "John Smith");
   
+  //Retrieves the custom annotation property
+  String creator = brain.getAnnotation("BRAIN01", "creator");
 }
 ```
 
@@ -258,7 +275,57 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-### Testing the profile of the ontology
+### Querying the ontology with the reasoner<a id="reasoner"/>
+
+```java
+public static void main(String[] args) throws BrainException {
+  
+  Brain brain = new Brain();
+  brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
+  
+  //Retrieves the name of the subclasses of an expression (first argument).
+  //The second argument direct whether only the direct subclasses should be
+  //retrieved or not (true = subclasses; false = descendant classes).
+  List<String> subClasses = brain.getSubClasses("part-of some Cell", false);
+  
+  //Iterates over the list and print the result.
+  for (String subClass : subClasses) {
+    System.out.println("Subclass of 'part-of some Cell': " + subClass);
+  }
+
+  brain.addClass("A");
+  
+  //Retrieves all the direct subclasses of 'Thing' (top level)
+  //and prints the results
+  List<String> subClasses1 = brain.getSubClasses("Thing", true);
+  for (String subClass1 : subClasses1) {
+    System.out.println("Subclass of 'Thing': " + subClass1);
+  }
+  
+  //It is also possible to retrieve the super classes:
+  brain.getSuperClasses("A", true);
+  
+  //as well as the equivalentClasses:
+  brain.getEquivalentClasses("part-of some Cell");
+}
+```
+
+### Logical test via the reasoner<a id="test"/>
+```java
+public static void main(String[] args) throws BrainException {
+  
+  Brain brain = new Brain();
+  brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
+  
+  //Test whether 'Cell' is a direct subclass of 'Thing'
+  boolean test = brain.isSubClass("Cell", "Thing", true);
+  
+  //Test for the super classes
+  boolean test1 = brain.isSuperClass("part-of some Cell", "Nucleus", true);
+}
+```
+
+### Testing the profile of the ontology<a id="profile"/>
 
 **Brain** is focused on the handling of ontologies respecting the OWL 2 EL profile. However it doesn't strictly
 prevent you from using constructs not in the scope of this profile, as you still have access to the underlying OWL-API (facade pattern).
