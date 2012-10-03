@@ -1,6 +1,13 @@
 List of examples:
 
 - [OWL classes handling](#classes)
+- [OWL classes handling(#classes)
+- [OWL object properties handling(#oproperties)
+- [OWL data properties handling(#dproperties)
+- [OWL annotation properties handling(#aproperties)
+- [File handling(#file)
+- [Axioms declaration (hierarchy)(#taxo)
+- [References to external OWL entities(#external)
 
 - - -
 ### OWL classes handling<a id="classes"/>
@@ -30,7 +37,7 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-### OWL object properties handling
+### OWL object properties handling<a id="oproperties"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
@@ -61,7 +68,7 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-### OWL data properties handling
+### OWL data properties handling<a id="dproperties"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
@@ -82,7 +89,7 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-### OWL annotation properties handling
+### OWL annotation properties handling<a id="aproperties"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
@@ -104,7 +111,7 @@ public static void main(String[] args) throws BrainException {
 }
 ```
 
-### File handling
+### File handling<a id="file"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
@@ -153,7 +160,7 @@ Ontology: <http://www.example.org/demo.owl>
 Class: Nucleus
 ```
 
-### Axioms declaration (hierarchy)
+### Axioms declaration (hierarchy)<a id="taxo"/>
 ```java
 public static void main(String[] args) throws BrainException {
 
@@ -186,7 +193,7 @@ public static void main(String[] args) throws BrainException {
 
 ```
 
-### References to external OWL entities
+### References to external OWL entities<a id="external"/>
 
 An important facet of OWL ontologies is the capacity to reference to a class from an external ontology.
 In Brain you have the possibility to do so. Just enter the valid IRI of the entity you want to refer too.
