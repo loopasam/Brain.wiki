@@ -7,7 +7,9 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
+
 **Version:** 1.0
+
 **Release date version:** October 2012
 
 ## Installation
