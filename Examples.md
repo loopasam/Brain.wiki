@@ -105,7 +105,7 @@ public static void main(String[] args) throws BrainException {
   brain.addAnnotationProperty("creator");
   
   //Annotate the class with 
-  brain.annotation("BRAIN01", "creator", "Bob Marley");
+  brain.annotation("BRAIN01", "creator", "John Smith");
   
 }
 ```
@@ -236,4 +236,26 @@ Prefix: [...]
 Ontology: <brain.owl>
 
 Class: example:External-Class
+```
+
+### 
+
+### Loading external knowledge-bases<a id="learn"/>
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  
+  //Load the ontology from the web
+  brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
+  
+  //The class is accessible and the content of the loaded ontology is accessible
+  //Normal operation can be performed, e.g.
+  OWLClass cell = brain.getOWLClass("Cell");
+  brain.addClass("MyNewClass");
+  
+  //Declare a prefix shortcut before saving in order to get a more human readable file
+  brain.prefix("https://raw.github.com/loopasam/Brain/master/src/test/resources/", "demo");
+  brain.save("your/path/knowledge-base.owl");
+}
 ```
