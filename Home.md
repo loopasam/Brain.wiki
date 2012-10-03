@@ -2,15 +2,13 @@ Facade for type-less interaction with the OWL-API. **Brain** is designed for the
 knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL). 
 The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks.
 
-**Version:** 1.0
-
-**Release date version:** October 2012
-
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
 [Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact) |
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
+**Version:** 1.0
+**Release date version:** October 2012
 
 ## Installation
 
