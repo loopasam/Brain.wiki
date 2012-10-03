@@ -6,12 +6,11 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 **Release date version:** October 2012
 
+[Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
+[Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact) |
+| [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
+
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
-
-**Documentation:** [Wiki](https://github.com/loopasam/Brain/wiki)
-
-[Website](http://loopasam.github.com/Brain/) |
-[Bug reports](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
 
 ## Installation
 
