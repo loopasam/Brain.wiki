@@ -105,5 +105,6 @@ Class: Nucleus
 
 ### Documentation and examples
 
-The best way to learn **Brain** is via the [examples provided](./wiki/Examples). If you think that a feature is missing 
-or if you need some more help, feel free to [contact me](http://samuelcroset.com/contact).
+The best way to learn **Brain** is via the [examples provided](./wiki/Examples). 
+There is also a [reference](./wiki/Reference) summarising the methods.
+If you think that a feature is missing or if you need some more help, feel free to [contact me](http://samuelcroset.com/contact).
