@@ -1,3 +1,10 @@
+## I/O
+- Creating an instance of Brain: `Brain brain = new Brain();`
+- Creating a instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("htt://www.example.org/", "http://www.example.org/demo.owl");` 
+- Loading an ontology from an URI or a local file: `brain.learn("http://www.example.org/ontologyToLoad.owl")`
+- Saving an ontology in Manchester syntax: `brain.save("your/path/ontology.owl");`
+- Declaring a shortcut for a prefix: `brain.prefix("http://www.example.org/", "example");`
+
 ## OWL entities handling
 ### OWL classes handling
 - Adding a class to the knowledge-base: `brain.addClass("MyClass");`
@@ -43,6 +50,31 @@
 - Declaring a data property as sub-property of another one: `brain.subPropertyOf("MySubDataProperty", "MySuperDataProperty");`
 
 ### OWL annotation property axioms declaration
+- Asserting the value of an annotation property for an OWL entity: `brain.annotation("MyEntity", "MyAnnotationProperty", "MyValue");`
+- Asserting the value of rdfs:label of an OWL entity: `brain.label("MyEntity", "MyValue");`
+- Asserting the value of rdfs:comment of an OWL entity: `brain.comment("MyEntity", "MyValue");`
+- Asserting the value of rdfs:isDefinedBy of an OWL entity: `brain.isDefinedBy("MyEntity", "MyValue");`
+- Asserting the value of rdfs:seeAlso of an OWL entity: `brain.seeAlso("MyEntity", "MyValue");`
 
-## I/O
-- Loading an ontology: `brain.learn("http://www.example.org/ontologyToLoad.owl")`
+## Queries
+
+### OWL class queries
+- Retrieving the subclasses of an expression: `brain.getSubClasses("MyObjectProperty some MyClass", true);`
+- Retrieving the super classes of an expression: `brain.getSuperClasses("MyObjectProperty some MyClass", true);`
+- Retrieving the equivalent classes of an expression: `brain.getEquivalentClasses("MyObjectProperty some MyClass");`
+
+### Annotation queries
+- Retrieving the value of rdfs:label of an OWL entity: `brain.getLabel("MyEntity");`
+- Retrieving the value of rdfs:comment of an OWL entity: `brain.getComment("MyEntity");`
+- Retrieving the value of rdfs:seeAlso of an OWL entity: `brain.getSeeAlso("MyEntity");`
+- Retrieving the value of rdfs:isDefinedBy of an OWL entity: `brain.getIsDefinedBy("MyEntity");`
+- Retrieving the value of a custom annotation of an OWL entity: `brain.getAnnotation("MyClass", "MyCustomAnnotationProperty");`
+
+### Logical tests
+- Returns whether or not a class is the subclass of an other: `brain.isSubClass("SupposedSubClass", "SupposedSuperClass", true);`
+- Returns whether or not a class is the super class of an other: `brain.isSuperClass("SupposedSuperClass", "SupposedSubClass", true);`
+
+## Consistency checking
+### OWL 2 EL profile checking
+- Returns whether or not the ontology follows a OWL 2 EL profile: `brain.hasElProfile();`
+- Returns the list of violations present in the ontology in regards to OWL 2 EL profile: `brain.getElProfileViolations();`
