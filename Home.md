@@ -16,11 +16,26 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 ### Local
 
-//TODO github site whatever
+Download the `.jar` file from the [website](http://loopasam.github.com/Brain/) and add it to your classpath.
 
 ### Maven
 
-//TODO synchro with sonatype OSS
+The library will be available soon from the Central Repository. For the time being you will
+have to add a custom repository. Add the following to your `pom.xml`:
+
+```xml
+<dependency>
+  <groupId>uk.ac.ebi.brain</groupId>
+  <artifactId>Brain</artifactId>
+  <version>1.0</version>
+</dependency>
+[...]
+<repository>
+  <id>Sonatype releases repository</id>
+  <name>Sonatype's Maven releases repository</name>
+  <url>https://oss.sonatype.org/content/repositories/releases/</url>
+</repository>
+```
 
 ## Core concepts
 
