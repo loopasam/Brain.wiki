@@ -7,10 +7,17 @@
         <th>Example of Brain Implementation</th>
     </tr>
     <tr>
-        <td>`AI`</td>
-        <td>`A`</td>
-        <td>`Declaration(Class(A))`</td>
-        <td>`Class: A`</td>
-        <td>`brain.addClass("A")`</td>
+        <td>AI</td>
+        <td>A</td>
+        <td>Declaration(Class(A))</td>
+        <td>Class: A</td>
+        <td>brain.addClass("A")</td>
+    </tr>
+    <tr>
+        <td>C∩DI</td>
+        <td>C⊓DA</td>
+        <td>ObjectIntersectionOf(C D)</td>
+        <td>C and D</td>
+        <td>brain.equivalentClasses("A", "C and D")</td>
     </tr>
 </table>
