@@ -1,5 +1,6 @@
 <table>
     <tr>
+       <th></th>
         <th>Description Logic (DL) Semantics</th>
         <th>Description Logic (DL) Syntax</th>
         <th>OWL Functional-Style Syntax</th>
@@ -7,6 +8,7 @@
         <th>Example of Brain Implementation</th>
     </tr>
     <tr>
+        <td>atomic concept</td>
         <td>AI</td>
         <td>A</td>
         <td>Declaration(Class(A))</td>
@@ -14,6 +16,7 @@
         <td>brain.addClass("A")</td>
     </tr>
     <tr>
+        <td>intersection</td>
         <td>C∩DI</td>
         <td>C⊓DA</td>
         <td>ObjectIntersectionOf(C D)</td>
