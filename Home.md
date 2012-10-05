@@ -20,8 +20,7 @@ Download the `.jar` file from the [website](http://loopasam.github.com/Brain/) a
 
 ### Maven
 
-The library will be available soon from the Central Repository. For the time being you will
-have to add a custom repository. Add the following to your `pom.xml`:
+The library is available soon from the [Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cbrain). Add the following to your `pom.xml`:
 
 ```xml
 <dependency>
@@ -29,12 +28,6 @@ have to add a custom repository. Add the following to your `pom.xml`:
   <artifactId>Brain</artifactId>
   <version>1.0</version>
 </dependency>
-[...]
-<repository>
-  <id>Sonatype releases repository</id>
-  <name>Sonatype's Maven releases repository</name>
-  <url>https://oss.sonatype.org/content/repositories/releases/</url>
-</repository>
 ```
 
 ## Core concepts
