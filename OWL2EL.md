@@ -27,4 +27,20 @@ http://www.w3.org/TR/owl-primer/
         <td>C and D</td>
         <td>brain.equivalentClasses("A", "C and D")</td>
     </tr>
+    <tr>
+        <td>union</td>
+        <td>C∩DI</td>
+        <td>C⊔D</td>
+        <td>ObjectUnionOf(C D)</td>
+        <td>C or D</td>
+        <td>Not supported</td>
+    </tr>
+      <tr>
+        <td>complement</td>
+        <td>∆I \ CI</td>
+        <td>¬C</td>
+        <td>ObjectComplementOf(C)</td>
+        <td>not C</td>
+        <td>Not supported</td>
+    </tr>
 </table>
