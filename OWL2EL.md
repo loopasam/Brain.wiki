@@ -1,7 +1,7 @@
 http://www.w3.org/TR/owl-primer/
 
-[DL primer](./wiki/DL-primer.pdf)
-[OWL2 profiles](./wiki/OWL2-profile-primer.pdf)
+[DL primer](./DL-primer.pdf)
+[OWL2 profiles](./OWL2-profile-primer.pdf)
 
 + primer DL + OWL 2 profiles
 
