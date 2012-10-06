@@ -23,22 +23,22 @@ http://www.w3.org/TR/owl-primer/
     <tr>
         <td>intersection</td>
         <td>C⊓D</td>
-        <td>ObjectIntersectionOf(C D)</td>
-        <td>C and D</td>
-        <td>brain.equivalentClasses("A", "C and D")</td>
+        <td>ObjectIntersectionOf(C&nbsp;D)</td>
+        <td>C&nbsp;and&nbsp;D</td>
+        <td>brain.equivalentClasses("A",&nbsp;"C&nbsp;and&nbsp;D")</td>
     </tr>
     <tr>
         <td>union</td>
         <td>C⊔D</td>
-        <td>ObjectUnionOf(C D)</td>
-        <td>C or D</td>
+        <td>ObjectUnionOf(C&nbsp;D)</td>
+        <td>C&nbsp;or&nbsp;D</td>
         <td>Not supported</td>
     </tr>
       <tr>
         <td>complement</td>
         <td>¬C</td>
         <td>ObjectComplementOf(C)</td>
-        <td>not C</td>
+        <td>not&nbsp;C</td>
         <td>Not supported</td>
     </tr>
 </table>
