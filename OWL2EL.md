@@ -12,7 +12,7 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <th>Example of Brain Implementation</th>
     </tr>
     <tr>
-    <td colspan="5">concept</td>
+    <td colspan="5" style="background-color: red">concept</td>
     </tr>
     <tr>
         <td>atomic concept</td>
