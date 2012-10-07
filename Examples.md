@@ -11,6 +11,7 @@
 - [Querying the ontology with the reasoner](#reasoner)
 - [Logical test via the reasoner](#test)
 - [Testing the profile of the ontology](#profile)
+- [Retrieving unsatisfiable classes](#unsatisfiable)
 
 - - -
 ### OWL classes handling<a id="classes"/>
@@ -350,4 +351,20 @@ public static void main(String[] args) throws BrainException {
   }
 }
 ```
- 
+
+### Retrieving unsatisfiable classes<a id="unsatisfiable"/>
+
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  brain.addClass("Cell");
+  
+  //Asserts an inconsistent axiom
+  brain.disjointClasses("Thing", "A");
+  
+  //Retrieves the unsatisfiable classes - "A" is in this list
+  List<String> unsatisfiableClasses = brain.getUnsatisfiableClasses();
+  
+}
+```

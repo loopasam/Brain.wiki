@@ -78,3 +78,6 @@
 ### OWL 2 EL profile checking
 - Returns whether or not the ontology follows a OWL 2 EL profile: `brain.hasElProfile();`
 - Returns the list of violations present in the ontology in regards to OWL 2 EL profile: `brain.getElProfileViolations();`
+
+### Unsatisfiable Classes
+- Returns the list of unsatisfiable classes present in the ontology: `brain.getUnsatisfiableClasses();`
