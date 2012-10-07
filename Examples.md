@@ -361,9 +361,9 @@ public static void main(String[] args) throws BrainException {
   brain.addClass("Cell");
   
   //Asserts an inconsistent axiom
-  brain.disjointClasses("Thing", "A");
+  brain.disjointClasses("Thing", "Cell");
   
-  //Retrieves the unsatisfiable classes - "A" is in this list
+  //Retrieves the unsatisfiable classes - "Cell" is in this list
   List<String> unsatisfiableClasses = brain.getUnsatisfiableClasses();
   
 }
