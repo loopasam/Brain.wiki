@@ -11,9 +11,9 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <th>OWL Manchester Syntax</th>
         <th>Example of Brain Implementation</th>
     </tr>
-    <tr>
-    <td colspan="5" style="background-color: red">concept</td>
-    </tr>
+    <th>
+    <td colspan="5">concept</td>
+    </th>
     <tr>
         <td>atomic concept</td>
         <td>A</td>
