@@ -3,7 +3,7 @@ knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_
 The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks.
 
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
-[Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact) |
+[Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)

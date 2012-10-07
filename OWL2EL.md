@@ -12,11 +12,28 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <th>Example of Brain Implementation</th>
     </tr>
     <tr>
+    <td>concept</td>
+    </tr>
+    <tr>
         <td>atomic concept</td>
         <td>A</td>
         <td>Declaration(Class(A))</td>
         <td>Class: A</td>
         <td>brain.addClass("A");</td>
+    </tr>
+    <tr>
+        <td>atomic role</td>
+        <td>R</td>
+        <td>Declaration(ObjectProperty(P))</td>
+        <td>ObjectProperty: P</td>
+        <td>brain.addObjectProperty("P");</td>
+    </tr>
+    <tr>
+        <td>individual name</td>
+        <td>a</td>
+        <td>Declaration(NamedIndividual(a))</td>
+        <td>Individual: a</td>
+        <td>Not supported (To be implemented in a future version)</td>
     </tr>
     <tr>
         <td>intersection</td>
@@ -30,14 +47,14 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>C⊔D</td>
         <td>ObjectUnionOf(C&nbsp;D)</td>
         <td>C&nbsp;or&nbsp;D</td>
-        <td>Not supported</td>
+        <td>Not supported (Not in EL profile)</td>
     </tr>
       <tr>
         <td>complement</td>
         <td>¬C</td>
         <td>ObjectComplementOf(C)</td>
         <td>not&nbsp;C</td>
-        <td>Not supported</td>
+        <td>Not supported (Not in EL profile)</td>
     </tr>
      <tr>
         <td>top concept</td>
@@ -45,5 +62,26 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>owl:Thing</td>
         <td>owl:Thing</td>
         <td>brain.getOWLClass("Thing");</td>
+    </tr>
+     <tr>
+        <td>top concept</td>
+        <td>⊥</td>
+        <td>owl:Nothing</td>
+        <td>owl:Nothing</td>
+        <td>brain.getUnsatisfiableClasses();</td>
+    </tr>
+     <tr>
+        <td>existential restriction</td>
+        <td>∃R.C</td>
+        <td>ObjectSomeValuesFrom(P C)</td>
+        <td>P some C</td>
+        <td>brain.subClassOf("X", "P some C");</td>
+    </tr>
+     <tr>
+        <td>universal restriction</td>
+        <td>∀R.C</td>
+        <td>ObjectAllValuesFrom(P C)</td>
+        <td>P only C</td>
+        <td>Not supported (Not in EL profile)</td>
     </tr>
 </table>
