@@ -12,14 +12,17 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <th>Example of Brain Implementation</th>
     </tr>
     <tr>
-    <th colspan="5">concept</th>
+    <th colspan="5">Individuals</th>
+    </tr>
+        <tr>
+        <td>individual name</td>
+        <td>a</td>
+        <td>Declaration(NamedIndividual(a))</td>
+        <td>Individual: a</td>
+        <td>Not supported (To be implemented in a future version)</td>
     </tr>
     <tr>
-        <td>atomic concept</td>
-        <td>A</td>
-        <td>Declaration(Class(A))</td>
-        <td>Class: A</td>
-        <td>brain.addClass("A");</td>
+    <th colspan="5">Roles</th>
     </tr>
     <tr>
         <td>atomic role</td>
@@ -28,12 +31,15 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>ObjectProperty: P</td>
         <td>brain.addObjectProperty("P");</td>
     </tr>
+     <tr>
+    <th colspan="5">Concepts</th>
+    </tr>
     <tr>
-        <td>individual name</td>
-        <td>a</td>
-        <td>Declaration(NamedIndividual(a))</td>
-        <td>Individual: a</td>
-        <td>Not supported (To be implemented in a future version)</td>
+        <td>atomic concept</td>
+        <td>A</td>
+        <td>Declaration(Class(A))</td>
+        <td>Class: A</td>
+        <td>brain.addClass("A");</td>
     </tr>
     <tr>
         <td>intersection</td>
@@ -83,5 +89,18 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>ObjectAllValuesFrom(P C)</td>
         <td>P only C</td>
         <td>Not supported (Not in EL profile)</td>
+    </tr>
+    <tr>
+    <th colspan="5">Axioms</th>
+    </tr>
+        <tr>
+    <th colspan="5">ABox (assertional axioms)</th>
+    </tr>
+     <tr>
+        <td>concept assertion</td>
+        <td>C(a)</td>
+        <td>ClassAssertion(C a)</td>
+        <td>Types: C</td>
+        <td>Not supported (To be implemented in a future version)</td>
     </tr>
 </table>
