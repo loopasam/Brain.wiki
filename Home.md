@@ -6,7 +6,8 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
  
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
 [Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
-| [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
+| [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples) | 
+[OWL 2 EL](https://github.com/loopasam/Brain/wiki/OWL-2-EL)
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
