@@ -93,7 +93,7 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
     <tr>
     <th colspan="5">Axioms</th>
     </tr>
-        <tr>
+    <tr>
     <th colspan="5">ABox (assertional axioms)</th>
     </tr>
      <tr>
@@ -107,7 +107,31 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>role assertion</td>
         <td>R(a, b)</td>
         <td>ObjectPropertyAssertion(P&nbsp;a&nbsp;b)</td>
-        <td>Types:&nbsp;C</td>
+        <td>Individual:&nbsp;a<br />Facts:&nbsp;R&nbsp;b</td>
         <td>Not supported (To be implemented in a future version)</td>
+    </tr>
+     <tr>
+        <td>individual equality</td>
+        <td>a≈b</td>
+        <td>SameIndividual(a b)</td>
+        <td>Individual:&nbsp;a<br />SameAs:&nbsp;b</td>
+        <td>Not supported (To be implemented in a future version)</td>
+    </tr>
+     <tr>
+        <td>individual inequality</td>
+        <td>a≠b</td>
+        <td>DifferentIndividuals(a b)</td>
+        <td>Individual:&nbsp;a<br />DifferentFrom:&nbsp;b</td>
+        <td>Not supported (To be implemented in a future version)</td>
+    </tr>
+    <tr>
+    <th colspan="5">TBox (terminological axioms)</th>
+    </tr>
+     <tr>
+        <td>concept inclusion</td>
+        <td>C⊑D</td>
+        <td>SubClassOf(C D)</td>
+        <td>Class:&nbsp;C<br />SubClassOf:&nbsp;D</td>
+        <td>brain.subClassOf("C",&nbsp;"D");</td>
     </tr>
 </table>
