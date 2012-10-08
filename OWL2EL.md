@@ -48,20 +48,6 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>C&nbsp;and&nbsp;D</td>
         <td>brain.equivalentClasses("A",&nbsp;"C&nbsp;and&nbsp;D");</td>
     </tr>
-    <tr>
-        <td>union</td>
-        <td>C⊔D</td>
-        <td>ObjectUnionOf(C&nbsp;D)</td>
-        <td>C&nbsp;or&nbsp;D</td>
-        <td>Not supported (Not in EL profile)</td>
-    </tr>
-      <tr>
-        <td>complement</td>
-        <td>¬C</td>
-        <td>ObjectComplementOf(C)</td>
-        <td>not&nbsp;C</td>
-        <td>Not supported (Not in EL profile)</td>
-    </tr>
      <tr>
         <td>top concept</td>
         <td>⊤</td>
@@ -82,6 +68,20 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>ObjectSomeValuesFrom(P C)</td>
         <td>P&nbsp;some&nbsp;C</td>
         <td>brain.subClassOf("X", "P some C");</td>
+    </tr>
+    <tr>
+        <td>union</td>
+        <td>C⊔D</td>
+        <td>ObjectUnionOf(C&nbsp;D)</td>
+        <td>C&nbsp;or&nbsp;D</td>
+        <td>Not supported (Not in EL profile)</td>
+    </tr>
+      <tr>
+        <td>complement</td>
+        <td>¬C</td>
+        <td>ObjectComplementOf(C)</td>
+        <td>not&nbsp;C</td>
+        <td>Not supported (Not in EL profile)</td>
     </tr>
      <tr>
         <td>universal restriction</td>
@@ -154,21 +154,21 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
      <tr>
         <td>role inclusion</td>
         <td>R⊑S</td>
-        <td>SubObjectPropertyOf(R S)</td>
+        <td>SubObjectPropertyOf(R&nbsp;S)</td>
         <td>ObjectProperty:&nbsp;R<br />SubPropertyOf:&nbsp;S</td>
         <td>brain.subPropertyOf("R",&nbsp;"S");</td>
     </tr>
      <tr>
         <td>role equivalence</td>
         <td>R≡S</td>
-        <td>EquivalentObjectProperties(C D)</td>
+        <td>EquivalentObjectProperties(C&nbsp;D)</td>
         <td>ObjectProperty:&nbsp;R<br />EquivalentTo:&nbsp;S</td>
         <td>brain.equivalentProperties("R",&nbsp;"S");</td>
     </tr>
      <tr>
         <td>complex role inclusion</td>
         <td>R1◦R2⊑S</td>
-        <td>EquivalentObjectProperties(C D)</td>
+        <td>EquivalentObjectProperties(C&nbsp;D)</td>
         <td>ObjectProperty:&nbsp;S<br />SubPropertyChain:&nbsp;R1&nbsp;o&nbsp;R2</td>
         <td>brain.chain("R1 o R2",&nbsp;"S");</td>
     </tr>
