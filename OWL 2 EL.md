@@ -11,7 +11,7 @@ The W3C documentation is also a good source: [OWL 2 Web Ontology Language Primer
 [OWL 2 Web Ontology Language Profiles - OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL).
 
 The table below summarises some equivalences between Description Logic and OWL using various syntaxes. A example of implementation using Brain
-is also listed when available. The list is does not cover all possible constructs covered by Brain.
+is also listed when available. The list does not cover all possible constructs covered by Brain.
 
 <table>
     <tr>
