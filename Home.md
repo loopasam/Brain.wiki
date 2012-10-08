@@ -1,7 +1,9 @@
 Facade for type-less interaction with the OWL-API. **Brain** is designed for the manipulation of biomedical 
 knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL). 
-The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks.
-
+The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks and aims at bridging the gap
+ between Biology and Description Logic.
+ 
+ 
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
 [Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples)
@@ -112,6 +114,7 @@ Class: Nucleus
 
 ### Documentation and examples
 
+If you want to know more about Description Logic or OWL 2 EL, you can visit [this page](./wiki/OWL-2-EL).
 The best way to learn **Brain** is via the [examples provided](./wiki/Examples). 
-There is also a [reference](./wiki/Reference) summarising the methods.
+There is also a [reference](./wiki/Reference) summarising the methods as well as [a big table](./wiki/OWL-2-EL) comparing OWL with Description Logic. 
 If you think that a feature is missing or if you need some more help, feel free to [contact me](http://samuelcroset.com/contact).
