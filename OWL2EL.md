@@ -18,7 +18,7 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>individual name</td>
         <td>a</td>
         <td>Declaration(NamedIndividual(a))</td>
-        <td>Individual: a</td>
+        <td>Individual:&nbsp;a</td>
         <td>Not supported (To be implemented in a future version)</td>
     </tr>
     <tr>
@@ -28,7 +28,7 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>atomic role</td>
         <td>R</td>
         <td>Declaration(ObjectProperty(P))</td>
-        <td>ObjectProperty: P</td>
+        <td>ObjectProperty:&nbsp;P</td>
         <td>brain.addObjectProperty("P");</td>
     </tr>
      <tr>
@@ -38,7 +38,7 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>atomic concept</td>
         <td>A</td>
         <td>Declaration(Class(A))</td>
-        <td>Class: A</td>
+        <td>Class:&nbsp;A</td>
         <td>brain.addClass("A");</td>
     </tr>
     <tr>
@@ -80,14 +80,14 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>existential restriction</td>
         <td>∃R.C</td>
         <td>ObjectSomeValuesFrom(P C)</td>
-        <td>P some C</td>
+        <td>P&nbsp;some&nbsp;C</td>
         <td>brain.subClassOf("X", "P some C");</td>
     </tr>
      <tr>
         <td>universal restriction</td>
         <td>∀R.C</td>
         <td>ObjectAllValuesFrom(P C)</td>
-        <td>P only C</td>
+        <td>P&nbsp;only&nbsp;C</td>
         <td>Not supported (Not in EL profile)</td>
     </tr>
     <tr>
@@ -100,7 +100,14 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>concept assertion</td>
         <td>C(a)</td>
         <td>ClassAssertion(C a)</td>
-        <td>Types: C</td>
+        <td>Individual:&nbsp;a<br />Types:&nbsp;C</td>
+        <td>Not supported (To be implemented in a future version)</td>
+    </tr>
+     <tr>
+        <td>role assertion</td>
+        <td>R(a, b)</td>
+        <td>ObjectPropertyAssertion(P&nbsp;a&nbsp;b)</td>
+        <td>Types:&nbsp;C</td>
         <td>Not supported (To be implemented in a future version)</td>
     </tr>
 </table>
