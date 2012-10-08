@@ -134,4 +134,49 @@ http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
         <td>Class:&nbsp;C<br />SubClassOf:&nbsp;D</td>
         <td>brain.subClassOf("C",&nbsp;"D");</td>
     </tr>
+     <tr>
+        <td>concept equivalence</td>
+        <td>C≡D</td>
+        <td>EquivalentClasses(C D)</td>
+        <td>Class:&nbsp;C<br />EquivalentTo:&nbsp;D</td>
+        <td>brain.equivalentClasses("C",&nbsp;"D");</td>
+    </tr>
+     <tr>
+        <td>concept disjointness</td>
+        <td>C⊓D⊑⊥</td>
+        <td>DisjointClasses(C D)</td>
+        <td>Class:&nbsp;C<br />DisjointWith:&nbsp;D</td>
+        <td>brain.disjointClasses("C",&nbsp;"D");</td>
+    </tr>
+    <tr>
+    <th colspan="5">RBox (relational axioms)</th>
+    </tr>
+     <tr>
+        <td>role inclusion</td>
+        <td>R⊑S</td>
+        <td>SubObjectPropertyOf(R S)</td>
+        <td>ObjectProperty:&nbsp;R<br />SubPropertyOf:&nbsp;S</td>
+        <td>brain.subPropertyOf("R",&nbsp;"S");</td>
+    </tr>
+     <tr>
+        <td>role equivalence</td>
+        <td>R≡S</td>
+        <td>EquivalentObjectProperties(C D)</td>
+        <td>ObjectProperty:&nbsp;R<br />EquivalentTo:&nbsp;S</td>
+        <td>brain.equivalentProperties("R",&nbsp;"S");</td>
+    </tr>
+     <tr>
+        <td>complex role inclusion</td>
+        <td>R1◦R2⊑S</td>
+        <td>EquivalentObjectProperties(C D)</td>
+        <td>ObjectProperty:&nbsp;S<br />SubPropertyChain:&nbsp;R1&nbsp;o&nbsp;R2</td>
+        <td>brain.chain("R1 o R2",&nbsp;"S");</td>
+    </tr>
+     <tr>
+        <td>role transitivity</td>
+        <td>R◦R⊑R</td>
+        <td>TransitiveObjectProperty(R)</td>
+        <td>ObjectProperty:&nbsp;R<br />Characteristics:&nbsp;Transitive</td>
+        <td>brain.transitive("R");</td>
+    </tr>
 </table>
