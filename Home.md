@@ -112,7 +112,7 @@ Class: Nucleus
         part-of some Cell
 ```
 
-### Documentation and examples
+## Documentation and examples
 
 If you want to know more about Description Logic or OWL 2 EL, you can visit [this page](./wiki/OWL-2-EL).
 The best way to learn **Brain** is via the [examples provided](./wiki/Examples). 
