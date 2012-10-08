@@ -1,7 +1,15 @@
-http://www.w3.org/TR/owl-primer/
-http://www.w3.org/TR/owl2-profiles/#OWL_2_EL
-[DL primer](https://raw.github.com/wiki/loopasam/Brain/DL-primer.pdf)
-[OWL2 profiles](https://raw.github.com/wiki/loopasam/Brain/OWL2-profiles-primer.pdf)
+If you are not familiar with Description Logic I recommend the
+ following documents: [A Description Logic Primer](http://arxiv.org/pdf/1201.4089v1.pdf) by [Markus Krötzsch](http://korrekt.org/), 
+ [František Simančík](http://www.cs.ox.ac.uk/isg/people/frantisek.simancik/) and [Ian Horrocks](http://www.cs.ox.ac.uk/ian.horrocks/)
+  ([local version in case the link doesn't work anymore](https://raw.github.com/wiki/loopasam/Brain/DL-primer.pdf)).
+  
+  If you want to learn more about OWL 2 and the various profiles I recommend this paper by [Markus Krötzsch](http://korrekt.org/): 
+   [OWL 2 Profiles: An Introduction to Lightweight Ontology Languages](http://korrekt.org/papers/Kroetzsch_OWL_2_Profiles_Reasoning_Web_2012.pdf),
+   specially the first two parts ([local version in case the link doesn't work anymore](https://raw.github.com/wiki/loopasam/Brain/OWL2-profiles-primer.pdf)).
+
+The W3C documentation is also a good source: [OWL 2 Web Ontology Language Primer](http://www.w3.org/TR/owl-primer/) and 
+[OWL 2 Web Ontology Language Profiles - OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL).
+
 
 <table>
     <tr>
