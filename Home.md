@@ -3,7 +3,6 @@ knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_
 The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks and aims at bridging the gap
  between Biology and Description Logic.
  
- 
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
 [Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples) | 
@@ -11,7 +10,7 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
-**Version:** 1.0
+**Version:** 1.1 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
 
 **Release date version:** October 2012
 
@@ -23,13 +22,13 @@ Download the `.jar` file from the [website](http://loopasam.github.com/Brain/) a
 
 ### Maven
 
-The library is available soon from the [Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cbrain). Add the following to your `pom.xml`:
+The library is available from the [Central Repository](http://search.maven.org/#search%7Cga%7C1%7Cbrain). Add the following to your `pom.xml`:
 
 ```xml
 <dependency>
   <groupId>uk.ac.ebi.brain</groupId>
   <artifactId>Brain</artifactId>
-  <version>1.0</version>
+  <version>1.1</version>
 </dependency>
 ```
 
@@ -87,6 +86,8 @@ public static void main(String[] args) throws BrainException {
   brain.addObjectProperty("part-of");
   //Assert the axiom
   brain.subClassOf("Nucleus", "part-of some Cell");
+  //Free the resources used by the reasoner
+  brain.sleep();
 }
 ```
 

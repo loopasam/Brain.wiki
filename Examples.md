@@ -308,6 +308,9 @@ public static void main(String[] args) throws BrainException {
   
   //as well as the equivalentClasses:
   brain.getEquivalentClasses("part-of some Cell");
+  
+  //Do not forget to put to sleep in order to free resources after all queries are done.
+  brain.sleep();
 }
 ```
 
@@ -323,6 +326,9 @@ public static void main(String[] args) throws BrainException {
   
   //Test for the super classes
   boolean test1 = brain.isSuperClass("part-of some Cell", "Nucleus", true);
+  
+  //Do not forget to put to sleep in order to free resources after all queries are done.
+  brain.sleep();
 }
 ```
 
@@ -366,5 +372,7 @@ public static void main(String[] args) throws BrainException {
   //Retrieves the unsatisfiable classes - "Cell" is in this list
   List<String> unsatisfiableClasses = brain.getUnsatisfiableClasses();
   
+  //Do not forget to put to sleep in order to free resources after all queries are done.
+  brain.sleep();
 }
 ```

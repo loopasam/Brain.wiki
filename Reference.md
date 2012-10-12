@@ -1,9 +1,10 @@
 ## I/O
 - Creating an instance of Brain: `Brain brain = new Brain();`
-- Creating a instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("htt://www.example.org/", "http://www.example.org/demo.owl");` 
+- Creating a instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");` 
 - Loading an ontology from an URI or a local file: `brain.learn("http://www.example.org/ontologyToLoad.owl")`
 - Saving an ontology in Manchester syntax: `brain.save("your/path/ontology.owl");`
 - Declaring a shortcut for a prefix: `brain.prefix("http://www.example.org/", "example");`
+- Specifying the number of workers (threads) for Elk: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl", 4);`
 
 ## OWL entities handling
 ### OWL classes handling
@@ -57,6 +58,9 @@
 - Asserting the value of rdfs:seeAlso of an OWL entity: `brain.seeAlso("MyEntity", "MyValue");`
 
 ## Queries
+
+### Resources management
+- Put the reasoner into sleep. Should be done when queries are done: `brain.sleep();`
 
 ### OWL class queries
 - Retrieving the subclasses of an expression: `brain.getSubClasses("MyObjectProperty some MyClass", true);`
