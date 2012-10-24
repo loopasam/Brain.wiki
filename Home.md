@@ -86,8 +86,6 @@ public static void main(String[] args) throws BrainException {
   brain.addObjectProperty("part-of");
   //Assert the axiom
   brain.subClassOf("Nucleus", "part-of some Cell");
-  //Free the resources used by the reasoner
-  brain.sleep();
 }
 ```
 
