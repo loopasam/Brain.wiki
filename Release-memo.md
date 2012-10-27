@@ -1,7 +1,12 @@
+Release the snapshot
 `mvn clean deploy`
+
+Prepare the jar with dependencies
+`mvn assembly:assembly`
 
 commit
 
+Release procedure
 `mvn release:clean`
 
 `mvn release:prepare`
@@ -19,4 +24,4 @@ update wiki
 
 update gh-pages
 
-update reference
+update reference on the web page to the jar with dependencies
