@@ -3,6 +3,8 @@ Release the snapshot
 
 Prepare the jar with dependencies
 `mvn assembly:assembly`
+copy-paste the file into the github-pages branches (jar folder)
+update link
 
 commit
 
