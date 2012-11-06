@@ -61,6 +61,10 @@
 
 ### Resources management
 - Put the reasoner into sleep. Should be done when queries are done: `brain.sleep();`
+- Checks if a class is already present: `brain.knowsClass("MyClass");`
+- Checks if an object property is already present: `brain.knowsObjectProperty("MyClass");`
+- Checks if a data property is already present: `brain.knowsDataProperty("MyClass");`
+- Checks if an annotation property is already present: `brain.knowsAnnotationProperty("MyClass");`
 
 ### OWL class queries
 - Retrieving the subclasses of an expression: `brain.getSubClasses("MyObjectProperty some MyClass", true);`

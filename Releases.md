@@ -1,3 +1,8 @@
+### 1.2 - November 6, 2012
+- Fixed a memory leak coming from the bidishortformMapper.
+- Add the knows() method series.
+- Fixed bug on learn() method when integrated ontologies.
+
 ### 1.1 - October 12, 2012
 - Performance improved for multiple consecutive queries.
 - Control over Elk threading: It's possible to set the number of workers assigned for the classification.

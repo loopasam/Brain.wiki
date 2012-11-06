@@ -11,9 +11,9 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
-**Version:** 1.1 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
+**Version:** 1.2 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
 
-**Release date version:** October 2012
+**Release date version:** November 2012
 
 ## Installation
 
@@ -29,7 +29,7 @@ The library is available from the [Central Repository](http://search.maven.org/#
 <dependency>
   <groupId>uk.ac.ebi.brain</groupId>
   <artifactId>Brain</artifactId>
-  <version>1.1</version>
+  <version>1.2</version>
 </dependency>
 ```
 
