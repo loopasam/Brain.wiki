@@ -29,7 +29,7 @@ The library is available from the [Central Repository](http://search.maven.org/#
 <dependency>
   <groupId>uk.ac.ebi.brain</groupId>
   <artifactId>Brain</artifactId>
-  <version>1.2</version>
+  <version>1.3</version>
 </dependency>
 ```
 
