@@ -1,3 +1,6 @@
+### 1.3 - December 4, 2012
+- Fixed a memory leak coming from the classify() method.
+
 ### 1.2 - November 6, 2012
 - Fixed a memory leak coming from the bidishortformMapper.
 - Add the knows() method series.

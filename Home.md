@@ -11,7 +11,7 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
-**Version:** 1.2 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
+**Version:** 1.3 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
 
 **Release date version:** November 2012
 
