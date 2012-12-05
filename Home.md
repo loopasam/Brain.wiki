@@ -119,3 +119,7 @@ If you want to know more about Description Logic or OWL 2 EL, you can visit [thi
 The best way to learn **Brain** is via the [examples provided](./wiki/Examples). 
 There is also a [reference](./wiki/Reference) summarising the methods as well as [a big table](./wiki/OWL-2-EL) comparing OWL with Description Logic. 
 If you think that a feature is missing or if you need some more help, feel free to [contact me](http://samuelcroset.com/contact).
+
+## Credits
+
+Thanks to [pagekite](https://pagekite.net/) for supporting the debug and development of the library by providing a free account.
