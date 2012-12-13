@@ -8,6 +8,7 @@ The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning t
 | [Reference](https://github.com/loopasam/Brain/wiki/Reference) | [Examples](https://github.com/loopasam/Brain/wiki/Examples) | 
 [OWL 2 EL](https://github.com/loopasam/Brain/wiki/OWL-2-EL) 
 | [Presentation](http://loopasam.github.com/Brain/presentation/brain-presentation.html#1)
+| [Javadoc](http://loopasam.github.com/Brain/javadoc/)
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
