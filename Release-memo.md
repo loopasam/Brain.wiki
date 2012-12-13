@@ -26,4 +26,7 @@ update wiki
 
 update gh-pages
 
+Download java doc from [Maven](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22Brain%22)
+Put it in `javadoc` folder on the gh-pages
+
 update reference on the web page to the jar with dependencies
