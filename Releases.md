@@ -1,3 +1,7 @@
+### 1.4-SNAPSHOT (in progress)
+- Fixed problem in classify()
+- Javadoc available on GitHub site
+
 ### 1.3 - December 4, 2012
 - Fixed a memory leak coming from the classify() method.
 
