@@ -3,6 +3,7 @@
 - Javadoc available on GitHub site
 - It is possible to `learn()` a brain now
 - Class expression can be expressed with their rdfs:label for queries
+- Prefixes are conserved while using learn()
 
 ### 1.3 - December 4, 2012
 - Fixed a memory leak coming from the classify() method.
