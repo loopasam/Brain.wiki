@@ -1,4 +1,6 @@
 ### 1.4-SNAPSHOT (in progress)
+- GetSub/Super/Equivalent classes are now synchronized in order to better match web server requirements
+and consistency.
 - Fixed problem in `classify()`
 - Javadoc available on GitHub site
 - It is possible to `learn()` a brain now
