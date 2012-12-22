@@ -1,4 +1,11 @@
 ### 1.4-SNAPSHOT (in progress)
+- Still to do: Doc for Javadoc in fixing the latest TODOs in code. Modifying also the text in the
+home page to make it more web application oriented. Then releasing the 1.4
+
+***
+
+- Constructor from ontology implemented (requirement from VFB)
+- Bug fixed while removing the external entities.
 - GetSub/Super/Equivalent classes are now synchronized in order to better match web server requirements
 and consistency.
 - Fixed problem in `classify()`
