@@ -1,6 +1,7 @@
 ### 1.4-SNAPSHOT (in progress)
 - Still to do: Doc for Javadoc in fixing the latest TODOs in code. Modifying also the text in the
-home page to make it more web application oriented. Then releasing the 1.4
+home page to make it more web application oriented. Then releasing the 1.4. Put an example with
+inconsistent classes while retrieving subclasses (subclasses "G" = 3)
 
 ***
 
