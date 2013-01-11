@@ -1,10 +1,12 @@
-### 1.4-SNAPSHOT (in progress)
-- Still to do: Doc for Javadoc in fixing the latest TODOs in code. Modifying also the text in the
-home page to make it more web application oriented. Then releasing the 1.4. Put an example with
-inconsistent classes while retrieving subclasses (subclasses "G" = 3)
+### 1.4.1-SNAPSHOT (in progress)
+- TODO: getEntity should also deal with external classes
+- TODO: individuals handling
+- TODO: examples with 1.4 features
+- TODO: Revision on text presentation
+- TODO: It should be possible to run query from any type of annotations and not only labels
 
-***
-
+### 1.4 - January 11, 2013
+- Javadoc extended
 - Constructor from ontology implemented (requirement from VFB)
 - Bug fixed while removing the external entities.
 - GetSub/Super/Equivalent classes are now synchronized in order to better match web server requirements
