@@ -9,9 +9,12 @@
 - [References to external OWL entities](#external)
 - [Loading external knowledge-bases](#learn)
 - [Querying the ontology with the reasoner](#reasoner)
+- [Querying the ontology via the labels of entities](#labels)
 - [Logical test via the reasoner](#test)
 - [Testing the profile of the ontology](#profile)
 - [Retrieving unsatisfiable classes](#unsatisfiable)
+- [Retrieving unsatisfiable classes](#unsatisfiable)
+
 
 - - -
 ### OWL classes handling<a id="classes"/>
@@ -265,6 +268,10 @@ public static void main(String[] args) throws BrainException {
   //Load the ontology from the web
   brain.learn("https://raw.github.com/loopasam/Brain/master/src/test/resources/demo.owl");
   
+  //Knowledge bases can also be learn from other brain objects
+  Brain brain2 = new Brain();
+  brain2.learn(brain);
+  
   //The class is accessible and the content of the loaded ontology is accessible
   //standard operations can be performed, e.g.
   OWLClass cell = brain.getOWLClass("Cell");
@@ -287,6 +294,7 @@ public static void main(String[] args) throws BrainException {
   //Retrieves the name of the subclasses of an expression (first argument).
   //The second argument direct whether only the direct subclasses should be
   //retrieved or not (true = subclasses; false = descendant classes).
+  //This method is synchronized and should be thread safe.
   List<String> subClasses = brain.getSubClasses("part-of some Cell", false);
   
   //Iterates over the list and print the result.
@@ -313,6 +321,28 @@ public static void main(String[] args) throws BrainException {
   brain.sleep();
 }
 ```
+
+### Querying the ontology via the labels of entities<a id="labels"/>
+
+```java
+public static void main(String[] args) throws BrainException {
+  
+  Brain brain = new Brain();
+  brain.addClass("ID01");
+  brain.label("ID01", "Cell");
+  
+  //Retrieves the name of the subclasses of an expression
+  //Formulated with entities labels (`rdfs:label`).
+  //This method is synchronized and should be thread safe.
+  List<String> subClasses = brain.getSubClassesFromLabel("Cell", false);
+  //Note that labels should not contain spaces, or if they do the label
+  //must be surrounded with single quotes (').
+  
+  //Do not forget to put to sleep in order to free resources after all queries are done.
+  brain.sleep();
+}
+```
+
 
 ### Logical test via the reasoner<a id="test"/>
 ```java

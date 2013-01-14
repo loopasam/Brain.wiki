@@ -1,7 +1,11 @@
-Facade for type-less interaction with the OWL-API. **Brain** is designed for the manipulation of biomedical 
-knowledge-bases expressed in [OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL). 
-The library relies on [Elk](http://elk-reasoner.googlecode.com/) for reasoning tasks and aims at bridging the gap
- between Biology and Description Logic.
+**Brain** helps you to quickly and easily buid OWL ontologies and knowledge bases. It aims at bridging the gap
+ between graphical user interfaces (GUI) such as [Protege](http://protege.stanford.edu/) and the 
+ [OWL-API](http://owlapi.sourceforge.net/).
+
+The library is
+useful to develop Semantic Web applications and particularly suited for the biomedical domain.
+Brain wraps the interaction with the OWL-API an relies on [Elk](http://elk-reasoner.googlecode.com/) 
+for reasoning tasks.
  
 [Documentation](https://github.com/loopasam/Brain/wiki) | [Website](http://loopasam.github.com/Brain/) |
 [Issues](https://github.com/loopasam/Brain/issues) | [Feedback](http://samuelcroset.com/contact)
@@ -56,7 +60,7 @@ Basically, a instance of a **Brain** object hold a reference to only one ontolog
 The names of OWL entities handled by a **Brain** object have to be unique. This is motivated by the fact that **Brain** hides as much as possible the cumbersome
  interaction with prefixes, IRI and URIs. Everything resolves to names.
 
-### Type less
+### Typeless
 
 The interaction with the ontology is done via strings (type-less). Expressions and queries are formulated in Manchester syntax. 
 It results in less and more explicit code.
