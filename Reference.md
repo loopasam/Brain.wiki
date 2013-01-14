@@ -1,8 +1,8 @@
 ## I/O
 - Creating an instance of Brain: `Brain brain = new Brain();`
 - Creating an instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");` 
-- Loading an ontology from an URI or a local file: `brain.learn("http://www.example.org/ontologyToLoad.owl")`
-- Loading the axioms from another Brain instance: `brain1.learn(brain2)`
+- Loading an ontology from an URI or a local file: `brain.learn("http://www.example.org/ontologyToLoad.owl");`
+- Loading the axioms from another Brain instance: `brain1.learn(brain2);`
 - Saving an ontology in Manchester syntax: `brain.save("your/path/ontology.owl");`
 - Declaring a shortcut for a prefix: `brain.prefix("http://www.example.org/", "example");`
 - Specifying the number of workers (threads) for Elk: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl", 4);`
