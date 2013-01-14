@@ -1,10 +1,12 @@
 ## I/O
 - Creating an instance of Brain: `Brain brain = new Brain();`
-- Creating a instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");` 
+- Creating an instance of Brain with a special prefix and ontology IRI: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl");` 
 - Loading an ontology from an URI or a local file: `brain.learn("http://www.example.org/ontologyToLoad.owl")`
+- Loading the axioms from another Brain instance: `brain1.learn(brain2)`
 - Saving an ontology in Manchester syntax: `brain.save("your/path/ontology.owl");`
 - Declaring a shortcut for a prefix: `brain.prefix("http://www.example.org/", "example");`
 - Specifying the number of workers (threads) for Elk: `Brain brain = new Brain("http://www.example.org/", "http://www.example.org/demo.owl", 4);`
+- Creating an instance of Brain from an OWLOntology object: `Brain brain = new Brain(OWLOntology);`
 
 ## OWL entities handling
 ### OWL classes handling
@@ -67,9 +69,14 @@
 - Checks if an annotation property is already present: `brain.knowsAnnotationProperty("MyClass");`
 
 ### OWL class queries
-- Retrieving the subclasses of an expression: `brain.getSubClasses("MyObjectProperty some MyClass", true);`
-- Retrieving the super classes of an expression: `brain.getSuperClasses("MyObjectProperty some MyClass", true);`
-- Retrieving the equivalent classes of an expression: `brain.getEquivalentClasses("MyObjectProperty some MyClass");`
+- Retrieving the subclasses of an expression (thread-safe): `brain.getSubClasses("MyObjectProperty some MyClass", true);`
+- Retrieving the super classes of an expression (thread-safe): `brain.getSuperClasses("MyObjectProperty some MyClass", true);`
+- Retrieving the equivalent classes of an expression (thread-safe): `brain.getEquivalentClasses("MyObjectProperty some MyClass");`
+
+### OWL label class queries
+- Retrieving the subclasses of an expression (thread-safe) using `rdfs:label` values: `brain.getSubClassesFromLabel("MyObjectPropertyLabel some MyClassLabel", true);`
+- Retrieving the super classes of an expression (thread-safe) using `rdfs:label` values: `brain.getSuperClassesFromLabel("MyObjectPropertyLabel some MyClassLabel", true);`
+- Retrieving the equivalent classes of an expression (thread-safe) using `rdfs:label` values: `brain.getEquivalentClassesFromLabel("MyObjectPropertyLabel some MyClassLabel");`
 
 ### Annotation queries
 - Retrieving the value of rdfs:label of an OWL entity: `brain.getLabel("MyEntity");`
