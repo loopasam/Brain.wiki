@@ -1,4 +1,6 @@
 ### 1.4.1-SNAPSHOT (in progress)
+- Updated to Elk 0.3.2 - Fixed an issue causing a deadlock with many workers in the saturation stage.
+- Updated dependencies for OWL API to v.3.4.2.
 - TODO: getEntity should also deal with external classes
 - TODO: individuals handling
 - TODO: examples with 1.4 features
