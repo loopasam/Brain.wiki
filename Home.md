@@ -20,6 +20,8 @@ for reasoning tasks.
 
 **Release date version:** January 2013
 
+**Licence:** [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). The OWL-API and ELK are available under the same licensing.
+
 ## Installation
 
 ### Local
