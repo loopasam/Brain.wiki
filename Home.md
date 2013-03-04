@@ -22,7 +22,7 @@ for reasoning tasks.
 
 **Licence:** [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). The OWL-API and ELK are available under the same licensing.
 
-**Questions:** [stackoverflow](http://stackoverflow.com/tags/owl/info) with tag `owl`.
+**Questions and problems:** [Stack Overflow](http://stackoverflow.com/tags/owl/info) with tag `owl`.
 
 ## Installation
 
