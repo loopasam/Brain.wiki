@@ -1,11 +1,14 @@
-### 1.4.1-SNAPSHOT (in progress)
-- Updated to Elk 0.3.2 - Fixed an issue causing a deadlock with many workers in the saturation stage.
-- Updated dependencies for OWL API to v.3.4.2.
+### 1.4.2-SNAPSHOT (in progress)
 - TODO: getEntity should also deal with external classes
 - TODO: individuals handling
 - TODO: examples with 1.4 features
-- TODO: Revision on text presentation
 - TODO: It should be possible to run query from any type of annotations and not only labels
+
+### 1.4.1 - March 4, 2013
+- Updated to Elk 0.3.2 - Fixed an issue causing a deadlock with many workers in the saturation stage.
+- Updated dependencies for OWL API to v.3.4.2.
+- Rewording on the website + wiki
+- Fixed a bug with `flush()` for axioms
 
 ### 1.4 - January 11, 2013
 - Javadoc extended

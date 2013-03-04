@@ -16,9 +16,9 @@ for reasoning tasks.
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
-**Version:** 1.4 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
+**Version:** 1.4.1 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
 
-**Release date version:** January 2013
+**Release date version:** March 2013
 
 **Licence:** [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). The OWL-API and ELK are available under the same licensing.
 
@@ -36,7 +36,7 @@ The library is available from the [Central Repository](http://search.maven.org/#
 <dependency>
   <groupId>uk.ac.ebi.brain</groupId>
   <artifactId>Brain</artifactId>
-  <version>1.4</version>
+  <version>1.4.1</version>
 </dependency>
 ```
 
