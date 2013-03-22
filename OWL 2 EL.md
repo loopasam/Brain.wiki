@@ -126,7 +126,7 @@ is also listed when available. The list does not cover all possible constructs c
     </tr>
      <tr>
         <td>individual equality</td>
-        <td>a≈b</td>
+        <td>a=b</td>
         <td>SameIndividual(a b)</td>
         <td>Individual:&nbsp;a<br />SameAs:&nbsp;b</td>
         <td>Not supported (To be implemented in a future version)</td>
