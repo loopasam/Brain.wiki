@@ -10,6 +10,10 @@ If you are not familiar with Description Logic I recommend the
 The W3C documentation is also a good source: [OWL 2 Web Ontology Language Primer](http://www.w3.org/TR/owl-primer/) and 
 [OWL 2 Web Ontology Language Profiles - OWL 2 EL](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL).
 
+You can also look at a [recent document](http://owl.cs.manchester.ac.uk/tutorials/fhkbtutorial/resources/FHKB-tutorial_v1_0.pdf) (2013)
+illustrating how to represent the Steven's family history using OWL
+([local version in case the link doesn't work anymore](https://raw.github.com/wiki/loopasam/Brain/FHKB-tutorial.pdf)).
+
 The table below summarises some equivalences between Description Logic and OWL using various syntaxes. A example of implementation using Brain
 is also listed when available. The list does not cover all possible constructs covered by Brain and is strongly inspired from the documents mentioned above.
 
