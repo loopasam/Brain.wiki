@@ -1,8 +1,15 @@
-### 1.4.2-SNAPSHOT (in progress)
+### 1.4.3-SNAPSHOT (in progress)
 - TODO: getEntity should also deal with external classes
-- TODO: individuals handling
-- TODO: examples with 1.4 features
 - TODO: It should be possible to run query from any type of annotations and not only labels
+- TODO doc for Jaccard similarity
+
+### 1.4.2 - June 18, 2013
+- Named individuals handling, as in ELK 0.3.2:
+- Type (class) assertion
+- Object property assertion (facts or triples)
+- Instances retrieval via reasoning
+- Documentation about individuals
+- Implementation of semantic similarity measure: Jaccard coefficient
 
 ### 1.4.1 - March 4, 2013
 - Updated to Elk 0.3.2 - Fixed an issue causing a deadlock with many workers in the saturation stage.
@@ -19,7 +26,7 @@ and consistency.
 - Fixed problem in `classify()`
 - Javadoc available on GitHub site
 - It is possible to `learn()` a brain now
-- Class expression can be expressed with their rdfs:label for queries
+- Class expression can be expressed with their `rdfs:label` for queries
 - Prefixes are conserved while using learn()
 
 ### 1.3 - December 4, 2012

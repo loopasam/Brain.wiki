@@ -4,6 +4,7 @@
 - [OWL object properties handling](#oproperties)
 - [OWL data properties handling](#dproperties)
 - [OWL annotation properties handling](#aproperties)
+- [OWL named individuals handling](#individuals)
 - [File handling](#file)
 - [Axioms declaration (hierarchy)](#taxo)
 - [References to external OWL entities](#external)
@@ -12,7 +13,6 @@
 - [Querying the ontology via the labels of entities](#labels)
 - [Logical test via the reasoner](#test)
 - [Testing the profile of the ontology](#profile)
-- [Retrieving unsatisfiable classes](#unsatisfiable)
 - [Retrieving unsatisfiable classes](#unsatisfiable)
 
 
@@ -128,6 +128,37 @@ public static void main(String[] args) throws BrainException {
   
   //Retrieves the custom annotation property
   String creator = brain.getAnnotation("BRAIN01", "creator");
+}
+```
+
+### OWL named individuals handling<a id="individuals"/>
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  
+  //Add a new named individual to the ontology
+  brain.addNamedIndividual("joe");
+  brain.addNamedIndividual("mary");
+  
+  //Retrieves the individual
+  OWLNamedIndividual joe = brain.getOWLNamedIndividual("joe");
+  
+  //Add a class
+  brain.addClass("Human");
+
+  //Type assertion for the individual
+  brain.type("Human", "joe");
+  
+  //Add an object property to the ontology
+  brain.addObjectProperty("knows");
+  
+  //Declare a triple
+  brain.objectPropertyAssertion("joe", "knows", "mary")
+  
+  //Will return the individual joe (computed via reasoning)
+  brain.getInstances("Human", false);
+  brain.sleep();
 }
 ```
 
