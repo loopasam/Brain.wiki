@@ -16,7 +16,7 @@ Release procedure
 `mvn release:perform`
 
 sign on: https://oss.sonatype.org/index.html
---> Staging repositories --> close --> release
+--> Staging repositories --> close
 
 `mvn clean`
 
@@ -26,7 +26,7 @@ update wiki
 
 update gh-pages
 
-Download java doc from [Maven](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22Brain%22)
+Download java doc from [Nexus OSS](https://oss.sonatype.org/index.html#nexus-search;quick~brain)
 Put it in `javadoc` folder on the gh-pages
 
 update reference on the web page to the jar with dependencies
