@@ -14,7 +14,7 @@
 - [Logical test via the reasoner](#test)
 - [Testing the profile of the ontology](#profile)
 - [Retrieving unsatisfiable classes](#unsatisfiable)
-
+- [Access to OWL-API methods](#owlapi)
 
 - - -
 ### OWL classes handling<a id="classes"/>
@@ -435,5 +435,25 @@ public static void main(String[] args) throws BrainException {
   
   //Do not forget to put to sleep in order to free resources after all queries are done.
   brain.sleep();
+}
+```
+
+### Access to OWL-API methods<a id="owlapi"/>
+Sometimes Brain methods do not provide enough control over the knowledge base. In such cases, the original [OWL-API](http://owlapi.sourceforge.net/) objects can be retrieved the following way:
+
+```java
+public static void main(String[] args) throws BrainException {
+
+  Brain brain = new Brain();
+  
+  //Retrieves the OWLOntology object from the OWL-API 
+  brain.getOntology();
+  
+  //Retrieves the OWLOntology object from the OWL-API 
+  //and applies a OWL-API method to count the axioms.
+  brain.getOntology().getAxiomCount();
+  
+  //Retrieves the OWLDataFactory object from the OWL-API 
+  brain.getFactory();
 }
 ```
