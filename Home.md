@@ -16,7 +16,7 @@ for reasoning tasks.
 
 **Author:** [Samuel Croset](http://www.samuelcroset.com)
 
-**Version:** 1.5 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
+**Version:** 1.5.1 ([release notes](https://github.com/loopasam/Brain/wiki/Releases))
 
 **Release date version:** March 2014
 
@@ -40,7 +40,7 @@ The library is available from the [Central Repository](http://search.maven.org/#
 <dependency>
   <groupId>uk.ac.ebi.brain</groupId>
   <artifactId>Brain</artifactId>
-  <version>1.5</version>
+  <version>1.5.1</version>
 </dependency>
 ```
 
