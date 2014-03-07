@@ -1,7 +1,10 @@
-### 1.4.3-SNAPSHOT (in progress)
+### 1.5-SNAPSHOT (in progress)
 - TODO: getEntity should also deal with external classes
 - TODO: It should be possible to run query from any type of annotations and not only labels
 - TODO doc for Jaccard similarity
+- Update to OWL-API from 3.4.2 to 3.4.10
+- Update ELK reasoner from 0.3.2 to 0.4.1
+- Update build to Java 1.7
 
 ### 1.4.2 - June 18, 2013
 - Named individuals handling, as in ELK 0.3.2:

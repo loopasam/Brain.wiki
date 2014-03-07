@@ -128,6 +128,10 @@ public static void main(String[] args) throws BrainException {
   
   //Retrieves the custom annotation property
   String creator = brain.getAnnotation("BRAIN01", "creator");
+
+  //Sometimes multiple annotations are present for a given entity.
+  //You can retrieve the list of values this way:
+  String creators = brain.getAnnotations("BRAIN01", "creator");
 }
 ```
 

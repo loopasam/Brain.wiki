@@ -84,6 +84,7 @@
 - Retrieving the value of rdfs:seeAlso of an OWL entity: `brain.getSeeAlso("MyEntity");`
 - Retrieving the value of rdfs:isDefinedBy of an OWL entity: `brain.getIsDefinedBy("MyEntity");`
 - Retrieving the value of a custom annotation of an OWL entity: `brain.getAnnotation("MyClass", "MyCustomAnnotationProperty");`
+- Retrieving the list of values of a custom annotation of an OWL entity: `brain.getAnnotations("MyClass", "MyCustomAnnotationProperty");`
 
 ### Logical tests
 - Returns whether or not a class is the subclass of an other: `brain.isSubClass("SupposedSubClass", "SupposedSuperClass", true);`
