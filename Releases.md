@@ -2,6 +2,7 @@
 - TODO: getEntity should also deal with external classes
 - TODO: It should be possible to run query from any type of annotations and not only labels
 - TODO doc for Jaccard similarity
+- TODO documentation for `learnAndDisambiguate()`
 
 ### 1.5 - March 2014
 - Update to OWL-API from 3.4.2 to 3.4.10
